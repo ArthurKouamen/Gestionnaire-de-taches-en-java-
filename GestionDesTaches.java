@@ -106,7 +106,7 @@ public class GestionDesTaches {
                 }else if (ligne.contains("Description")) {
                     description = ligne;
 
-                }else if (ligne.contains("E")) {
+                }else if (ligne.contains("Statut  de la tache : E")) {
                     System.out.println(id);
                     System.out.println(nom);
                     System.out.println(description);
@@ -126,6 +126,40 @@ public class GestionDesTaches {
     }
 
     public static void mesTachesTerminées() {
+          try {
+            BufferedReader reader = new BufferedReader(new FileReader("Json.txt"));
+            String ligne;
+            String id = "";
+            String nom = "";
+            String description = "";
+            LocalDateTime heureCreation = LocalDateTime.now();
+
+            while ((ligne = reader.readLine()) != null) {
+                if (ligne.contains("ID")) {
+                    id = ligne;
+
+                }else if (ligne.contains("Nom")) {
+                    nom = ligne;
+
+                }else if (ligne.contains("Description")) {
+                    description = ligne;
+
+                }else if (ligne.contains("Statut  de la tache : T")) {
+                    System.out.println(id);
+                    System.out.println(nom);
+                    System.out.println(description);
+                    System.out.println(ligne);
+                    System.out.println(heureCreation);
+                    
+                }
+            }
+
+            reader.close();
+            SousMenus.suiviDeTaches();
+        } catch (IOException e) {
+            System.out.println("Erreur lors de la lecture du fichier");
+            SousMenus.suiviDeTaches();
+        }
 
     }
 }
