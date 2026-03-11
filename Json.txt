@@ -1,0 +1,41 @@
+Nom de la tache : g
+Description : h
+Statut  de la tache : E
+Date et heure d'ajout : 2026-03-09T22:33:18.715088
+Nom de la tache : g
+Description : j
+Statut  de la tache : E
+Date et heure d'ajout : 2026-03-09T22:34:20.112399800
+Nom de la tache : Faire la lessive
+Description : laver les habits des parents
+Statut  de la tache : E
+Date et heure d'ajout : 2026-03-09T22:39:54.803482500
+[ 
+Nom de la tache : z
+Description : s
+Statut  de la tache : E
+Date et heure d'ajout : 2026-03-09T22:45:41.973657
+
+
+
+
+Nom de la tache : j
+Description : L
+Statut  de la tache : T
+Date et heure d'ajout : 2026-03-09T22:47:14.970064900
+
+
+
+ID : 1
+Nom de la tache : Manger
+Description : le eru
+Statut  de la tache : T
+Date et heure d'ajout : 2026-03-09T23:56:53.396930
+
+
+ID : 2
+Nom de la tache : faire les courses
+Description : pour la fete d'anniversaire
+Statut  de la tache : T
+Date et heure d'ajout : 2026-03-09T23:58:06.912983800
+
